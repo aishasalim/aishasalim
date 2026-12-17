@@ -1,22 +1,16 @@
 # Aisha Salimgereyeva
 
-I study Computer Engineering at Texas A&M and build tools for hardware verification. I research how reliably AI agents can help verify digital circuit designs at the register-transfer level.
+I’m on the software track of Computer Engineering at Texas A&M. I build full-stack apps and tools for AI agents. Lately I’ve been exploring how to catch mistakes when an agent edits a design over several turns.
 
-[Portfolio](https://aishasalim.github.io/) · [LinkedIn](https://www.linkedin.com/in/aisha-salimgereyeva/) · [Email](mailto:aishasalimg@gmail.com)
+[Portfolio](https://aishasalim.github.io/) / [LinkedIn](https://www.linkedin.com/in/aisha-salimgereyeva/) / [Email](mailto:aishasalimg@gmail.com)
 
-## Projects
+## Selected projects
 
-**[Cadproof](https://github.com/aishasalim/cadproof)** · Rust, Python, MCP<br>
-I built Cadproof to catch mechanical problems when AI agents edit CAD models. In the [Raspberry Pi Pico example](https://github.com/aishasalim/cadproof/blob/main/docs/pico.md), it checks whether the mounting holes still line up, the lid clears the board and a USB plug can reach the connector.
+**[Cadproof](https://github.com/aishasalim/cadproof)**<br>
+A Rust CLI and MCP server that lets AI agents check their CAD edits. I [compared Claude with and without the tool](https://github.com/aishasalim/cadproof/blob/main/bench/checks/RESULTS.md) across 12 engineering tasks, tracking accuracy, runtime and output tokens.
 
-**[64-bit ARMv8-style processor](https://github.com/aishasalim/single-cycle-armv8)** · Verilog, SystemVerilog, Python<br>
-I built a single-cycle CPU and a Python assembler for its test programs. I used assertions and a self-checking testbench to verify the design, then wrote additional tests for registers the [coverage report](https://github.com/aishasalim/single-cycle-armv8/blob/main/docs/COVERAGE.md) showed I’d missed.
+**[ZLP Scheduler](https://github.com/aishasalim/class-scheduler)**<br>
+A Next.js app and browser extension for Texas A&M’s Zachry Leadership Program. Students import their class schedules, and the app finds a shared 100-minute meeting window and shows which classes would need to move.
 
-## Merged contributions
-
-| Project | What I changed |
-| --- | --- |
-| Verilator | [Added multiple-driver checks for clocking block outputs](https://github.com/verilator/verilator/pull/7987) and [fixed a naming warning for parameters](https://github.com/verilator/verilator/pull/8226). |
-| Verible | [Added an output path option](https://github.com/chipsalliance/verible/pull/2574) so the Kythe extractor can write indexing data to a file. |
-| Intel ROHD | [Added an exception for duplicate interface port names](https://github.com/intel/rohd/pull/694). |
-| cocotb | [Refocused the First and Combine tests](https://github.com/cocotb/cocotb/pull/5713) on the behavior of the wrappers. |
+**[Render deploy alerts](https://github.com/aishasalim/render-discord-alerts)**<br>
+A scheduled GitHub Action that sends failed deploys and their logs to Discord. It tracks which failures it’s already reported so the same deploy won’t trigger repeat alerts.
