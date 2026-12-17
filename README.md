@@ -1,45 +1,22 @@
-# Hi, I’m Aisha Salimgereyeva 👋
+# Aisha Salimgereyeva
 
-Computer Engineering student at Texas A&M building **reliable AI systems**:
-agentic workflows, LLM evaluation, retrieval-grounded applications, and
-full-stack developer tools.
+I study Computer Engineering at Texas A&M and build tools for hardware verification. I research how reliably AI agents can help verify digital circuit designs at the register-transfer level.
 
-Houston, TX · [LinkedIn](https://www.linkedin.com/in/aisha-salimgereyeva/) ·
-[Portfolio](https://aishasalim.github.io/) ·
-[aishasalimg@gmail.com](mailto:aishasalimg@gmail.com)
+[Portfolio](https://aishasalim.github.io/) · [LinkedIn](https://www.linkedin.com/in/aisha-salimgereyeva/) · [Email](mailto:aishasalimg@gmail.com)
 
-## Focus
+## Projects
 
-- Applied ML: multimodal classification, data pipelines, confidence calibration, model evaluation
-- LLM systems: RAG, tool calling, structured outputs, AI-as-a-judge, reliability evaluation
-- AI engineering: agent orchestration, human-in-the-loop escalation, workflow automation
-- Software engineering: Python, TypeScript, .NET, React/Next.js, REST APIs, testing
+**[Cadproof](https://github.com/aishasalim/cadproof)** · Rust, Python, MCP<br>
+I built Cadproof to catch mechanical problems when AI agents edit CAD models. In the [Raspberry Pi Pico example](https://github.com/aishasalim/cadproof/blob/main/docs/pico.md), it checks whether the mounting holes still line up, the lid clears the board and a USB plug can reach the connector.
 
-## Selected Work
+**[64-bit ARMv8-style processor](https://github.com/aishasalim/single-cycle-armv8)** · Verilog, SystemVerilog, Python<br>
+I built a single-cycle CPU and a Python assembler for its test programs. I used assertions and a self-checking testbench to verify the design, then wrote additional tests for registers the [coverage report](https://github.com/aishasalim/single-cycle-armv8/blob/main/docs/COVERAGE.md) showed I’d missed.
 
-### LLM-Aided Hardware Verification
-Research project developing evaluation and reliability workflows for LLM-assisted RTL verification.
-**Note:** This work is currently private due to research and repository-access restrictions. I can discuss the system design, evaluation methodology, and my contributions upon request.
-**Stack:** Python, OpenAI API tool calling, SystemVerilog/UVM, Cadence Xcelium, JasperGold, JSON
+## Merged contributions
 
-### [Skin Condition Classification](https://github.com/aishasalim/skinterest-2b)
-Multimodal deep-learning system for skin-condition classification across skin tones.
-**Highlights:** 50K+ images and metadata · approximately 82–83% Top-3 accuracy  
-**Stack:** Python, TensorFlow/Keras, Xception, ResNet50V2, CNNs, pandas, NumPy
-
-### [AI Assistant for Code Learning](https://github.com/wtong2017/interactive-learning-vist-dev)
-RAG-based p5.js learning assistant that grounds responses in course-specific materials.
-**Focus:** contextual retrieval, structured source grounding, and LLM-response reliability  
-**Stack:** Python, OpenAI API, RAG, prompt engineering
-
-## Currently
-
-- Building evaluation and reliability workflows for tool-using LLM systems
-- Contributing to open-source AI, observability, or developer-tooling ecosystems
-- Seeking software engineering, ML engineering, and applied AI opportunities
-
-## Core Stack
-
-**AI/ML:** TensorFlow/Keras, scikit-learn, pandas, NumPy, RAG, OpenAI API, Claude  
-**AI Systems:** Agentic workflows, MCP, tool calling, structured outputs, LLM evaluation  
-**Engineering:** Python, TypeScript/JavaScript, SQL, .NET, React, Next.js, Node.js, Git
+| Project | What I changed |
+| --- | --- |
+| Verilator | [Added multiple-driver checks for clocking block outputs](https://github.com/verilator/verilator/pull/7987) and [fixed a naming warning for parameters](https://github.com/verilator/verilator/pull/8226). |
+| Verible | [Added an output path option](https://github.com/chipsalliance/verible/pull/2574) so the Kythe extractor can write indexing data to a file. |
+| Intel ROHD | [Added an exception for duplicate interface port names](https://github.com/intel/rohd/pull/694). |
+| cocotb | [Refocused the First and Combine tests](https://github.com/cocotb/cocotb/pull/5713) on the behavior of the wrappers. |
